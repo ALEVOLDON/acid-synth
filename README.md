@@ -2,7 +2,7 @@
 
 A simple acid synthesizer built with Python and PySide6.
 
-![Acid Synth Screenshot](https://i.ibb.co/1tXr2VRw/acid-synth.png)
+![Acid Synth Screenshot](acid-synth.png)
 
 ## Features
 
