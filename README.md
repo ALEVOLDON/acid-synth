@@ -2,7 +2,7 @@
 
 A simple acid synthesizer built with Python and PySide6.
 
-[Acid Synth Screenshot] https://i.ibb.co/1tXr2VRw/acid-synth.png  <!-- Replace with a real screenshot URL -->
+![Acid Synth Screenshot](https://i.ibb.co/1tXr2VRw/acid-synth.png)
 
 ## Features
 
@@ -58,4 +58,3 @@ python synth.py
 *   **`output underflow` in the console:** The `latency` and `blocksize` in `synth.py` have been adjusted to common values that should prevent this. If you still experience issues, you can try increasing the `blocksize` further.
 *   **Issues with package installation:** Ensure you have activated the virtual environment and that `pip` is up to date (`pip install --upgrade pip`).
 
-# acid-synth
